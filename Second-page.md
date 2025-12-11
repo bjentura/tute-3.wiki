@@ -4,4 +4,4 @@ A new second page in my wiki.
 Some text
 
 ## Heading 2
-More text
+More text and now some more text
